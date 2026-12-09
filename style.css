@@ -89,9 +89,10 @@ th { font-size:11px; text-transform:uppercase; letter-spacing:.06em; }
 .project-image {
     display: block;
     width: 100%;
-    max-width: 650px;
+    max-width: 450px;
     height: auto;
-    margin: 24px 0;
+    margin: 25px 0;
+}
 }
 
 /* External project links */
